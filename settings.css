@@ -1,0 +1,104 @@
+/* Settings Dialog */
+#settingsDialog {
+  background: rgba(15, 23, 42, 0.95);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 2rem;
+  width: 350px;
+  max-width: 90%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.3s ease;
+}
+
+#settingsDialog::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+}
+
+#settingsDialog h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+#settingsDialog label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+#settingsDialog input,
+#settingsDialog select {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1.2rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+#settingsDialog input::placeholder {
+  color: #94a3b8;
+}
+
+#settingsDialog select {
+  appearance: none;
+  cursor: pointer;
+}
+
+#settingsDialog .actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+#settingsDialog button {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+#settingsDialog button:not(:last-child) {
+  margin-right: 0.8rem;
+}
+
+#settingsDialog button.primary {
+  background: #3b82f6;
+  color: #fff;
+}
+
+#settingsDialog button.primary:hover {
+  background: #2563eb;
+}
+
+#settingsDialog button#cancelBtn {
+  background: #64748b;
+  color: #fff;
+}
+
+#settingsDialog button#cancelBtn:hover {
+  background: #475569;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

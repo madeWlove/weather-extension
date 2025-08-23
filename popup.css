@@ -1,0 +1,123 @@
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: linear-gradient(135deg, #232526 0%, #414345 100%);
+    --fg: #f3f3f3;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: linear-gradient(135deg, #f8fafc 0%, #e0e7ef 100%);
+    --fg: #232526;
+  }
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  box-sizing: border-box;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 2rem;
+  background-color: var(--bg);
+}
+
+#widget_title {
+  margin-top: 1em;
+}
+
+#tribute {
+  margin-top: 1em;
+  display: flex;
+  justify-content: center;
+}
+
+a {
+  color: #ccc;
+  font-size: 10px;
+}
+
+#settingsBtn {
+  width: 2em;
+  height: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--fg);
+  border: 1px solid #999;
+  background-color: var(--bg);
+  border-radius: 50%;
+}
+
+.weather-card {
+  background: rgba(15, 23, 42, 0.9);
+  color: #fff;
+  padding: 2rem 2rem 0.5rem 2rem;
+  border-radius: 20px;
+  width: 640px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.weather-card h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.weather-card .date {
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.main-temp {
+  font-size: 4rem;
+  font-weight: bold;
+}
+
+.weather-info {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+
+.condition {
+  font-size: 1.2rem;
+  margin: 0.5rem 0 1.5rem 0;
+}
+
+.details {
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+#forecast {
+  display: flex;
+  justify-content: space-between;
+}
+
+.forecast-day {
+  text-align: center;
+  flex: 1;
+}
+
+.forecast-day:not(:last-child) {
+  margin-right: 0.8rem;
+}
+
+.forecast-day img {
+  width: 40px;
+  margin: 0.5rem 0;
+}
+
+.forecast-day p {
+  font-size: 0.8rem;
+  margin: 0.3rem 0;
+}
+
+.forecast-day .temp {
+  font-weight: bold;
+}
